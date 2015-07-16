@@ -1,7 +1,28 @@
+
+PART ONE:Intro to MVC
 1.) The program first runs Startup.Configuration() which calls the method Startup.Auth.ConfigureAuth() then calls the HomeController.Index() to display the first page
 
 2.)65151
 
 3.) HomeController.About() and HomeController.Contact()
 
+PART TWO: ADDING a CONTROLLER
+1.)The RouteConfig.cs file contains the DEFAULT route, 
+CONTROLLER = "Home" ACTION ="Index"  ID = UrlParameter.Optional
+
+2.)The DEFAULT controller is the HOMECONTROLLER it's ACTION is to display the "Index" file
+
+3.) Send the parameters in the URL using a QUERY string like this:
+URL:  http://localhost:xxx/HelloWorld/Welcome/3?name=Rick
+The ? (question mark) in the above URL is a separator, and the query strings follow. The & character separates query strings.
+
+You can add a new MAPROUTE to your RouteConfig.cs file to add additional parameters you'd like to pass through the BROWSER like this
+routes.MapRoute(
+           name: "Hello",
+           url: "{controller}/{action}/{name}/{id}"
+       );
+
+When a URL like below is entered it takes in the NAME as an additional parameter and uses the routes.MapRoute named "Hello" to send those parameters   
+
+localhost:XXX/HelloWorld/Welcome/Scott/3.
 
