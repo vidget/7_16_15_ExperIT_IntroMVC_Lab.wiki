@@ -1,4 +1,4 @@
-1.) The program first runs Startup.cs.Configuration() which calls the method Startup.Auth.cs.ConfigureAuth()
+1.) The program first runs Startup.Configuration() which calls the method Startup.Auth.ConfigureAuth()
 
 2.)65151
 
