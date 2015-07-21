@@ -32,10 +32,10 @@ PART FIVE: CONFIGURING DATABASES
 1.)
 2.)The Connection String is found in the web.config file
 3.)Connection string format:
-"<connectionStrings>
-<add name="DefaultConnection" connectionString="Data Source=(LocalDb)\v11.0;AttachDbFilename=|DataDirectory|\aspnet-7_16_15_ExperIT_IntroMVC_Lab-20150716111434.mdf;Initial Catalog=aspnet-7_16_15_ExperIT_IntroMVC_Lab-20150716111434;Integrated Security=True" providerName="System.Data.SqlClient" />
-<add name="MovieDBContext" connectionString="Data Source=(LocalDB)\v11.0;AttachDbFilename=|DataDirectory|\Movies.mdf;Integrated Security=True" providerName="System.Data.SqlClient" />
-</connectionStrings>"
+connectionStrings
+add name="DefaultConnection" connectionString="Data Source=(LocalDb)\v11.0;AttachDbFilename=|DataDirectory|\aspnet-7_16_15_ExperIT_IntroMVC_Lab-20150716111434.mdf;Initial Catalog=aspnet-7_16_15_ExperIT_IntroMVC_Lab-20150716111434;Integrated Security=True" providerName="System.Data.SqlClient" /
+add name="MovieDBContext" connectionString="Data Source=(LocalDB)\v11.0;AttachDbFilename=|DataDirectory|\Movies.mdf;Integrated Security=True" providerName="System.Data.SqlClient" /
+/connectionStrings"
 
 PART SIX: SCAFFOLDING CONTROLLER
 1.) jquery.validate.js (a javascript file that is bundled with other js files in the bundle.config file)
