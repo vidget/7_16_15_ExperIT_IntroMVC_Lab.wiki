@@ -30,7 +30,7 @@ PART FOUR: ADDING A MODEL
 
 PART FIVE: CONFIGURING DATABASES
 1.)
-2.)
+2.)The Connection String is found in the web.config file
 3.)
 
 PART SIX: SCAFFOLDING CONTROLLER
