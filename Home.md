@@ -41,7 +41,10 @@ PART SIX: SCAFFOLDING CONTROLLER
 PART SEVEN:UNDERSTANDING SCAFFOLDING CONTROLLERS
 1.) GET Method
 2.) POST Method
-3.)
+3.) @Html.HiddenFor(model => model.ID)
+ @Html.LabelFor(model => model.Title, htmlAttributes: new { @class = "control-label col-md-2" })
+ @Html.EditorFor(model => model.Genre, new { htmlAttributes = new { @class = "form-control" } })
+@Html.ValidationMessageFor(model => model.Genre, "", new { @class = "text-danger" })
 
 PART EIGHT: ADDING SEARCH
 1.)
