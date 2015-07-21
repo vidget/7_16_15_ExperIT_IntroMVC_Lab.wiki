@@ -26,6 +26,11 @@ When a URL like below is entered it takes in the NAME as an additional parameter
 
 localhost:XXX/HelloWorld/Welcome/Scott/3.
 
+PART THREE: ADDING A VIEW
+
+PART FOUR: ADDING A MODEL
+
+PART FIVE: CONFIGURING DATABASES
 
 PART SIX: SCAFFOLDING CONTROLLER
 
