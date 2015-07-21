@@ -26,3 +26,10 @@ When a URL like below is entered it takes in the NAME as an additional parameter
 
 localhost:XXX/HelloWorld/Welcome/Scott/3.
 
+
+PART SIX: SCAFFOLDING CONTROLLER
+
+1.) jquery.validate.js (a javascript file that is bundled with other js files in the bundle.config file)
+2.)@foreach (loops through each entry in the database and list it to the screen)
+3.)App.Data folder in the Project. (Show all files if not visible)
+
