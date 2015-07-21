@@ -53,7 +53,7 @@ PART SEVEN:UNDERSTANDING SCAFFOLDING CONTROLLERS
 @Html.ValidationMessageFor(model => model.Genre, "", new { @class = "text-danger" })
 
 PART EIGHT: ADDING SEARCH
-1.)
+1.)Search uses a GET, it is only retrieving the information for the view. It doesn't alter the data. 
 2.)
 3.)
 
