@@ -27,13 +27,17 @@ When a URL like below is entered it takes in the NAME as an additional parameter
 localhost:XXX/HelloWorld/Welcome/Scott/3.
 
 PART THREE: ADDING A VIEW
-
+1.)
+2.) A ViewBag is a dynamic object that provides a convenient late-bound way to pass information to the view
+3.)
 PART FOUR: ADDING A MODEL
-
+1.)
+2.)
 PART FIVE: CONFIGURING DATABASES
-
+1.)
+2.)
+3.)
 PART SIX: SCAFFOLDING CONTROLLER
-
 1.) jquery.validate.js (a javascript file that is bundled with other js files in the bundle.config file)
 2.)@foreach (loops through each entry in the database and list it to the screen)
 3.)App.Data folder in the Project. (Show all files if not visible)
