@@ -38,3 +38,27 @@ PART SIX: SCAFFOLDING CONTROLLER
 2.)@foreach (loops through each entry in the database and list it to the screen)
 3.)App.Data folder in the Project. (Show all files if not visible)
 
+PART SEVEN:UNDERSTANDING SCAFFOLDING CONTROLLERS
+1.) GET Method
+2.) POST Method
+3.)
+
+PART EIGHT: ADDING SEARCH
+1.)
+2.)
+3.)
+
+PART NINE: MIGRATIONS AND SEEDING
+1.)
+2.)
+3.)
+
+PART TEN: MIGRATIONS AND
+1.)
+2.)
+3.)
+
+PART ELEVEN MIGRATIONS AND SEEDING
+1.)
+2.)
+3.)
