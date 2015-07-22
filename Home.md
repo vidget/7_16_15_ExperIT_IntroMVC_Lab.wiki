@@ -58,9 +58,9 @@ PART EIGHT: ADDING SEARCH
 3.)
 
 PART NINE: MIGRATIONS AND SEEDING
-1.)
-2.)
-3.)
+1.)seed(), it populates the database if the values that are hard coded in the method don't exit if they already exist it does nothing to that value. 
+2.)You don't want 2 records with the same data, so checking for existence prevents this. A record could already exist if the user enters the same data twice or the same data again. 
+3.)up() and down() methods
 
 PART TEN: MIGRATIONS AND
 1.)
